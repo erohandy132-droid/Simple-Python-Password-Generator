@@ -1,1 +1,3 @@
-This is a simple Password Maker so you never can get brute forced ever again
+# Simple Python Password Generator
+
+A Python script that generates random passwords using the secrets module.
